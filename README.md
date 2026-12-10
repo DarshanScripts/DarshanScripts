@@ -1,6 +1,6 @@
 # Darshan Shah
 
-I'm a software developer working on voice interfaces, applied machine learning, and the backend systems that support them.
+I'm a software developer working on voice interfaces, applied AI, and the backend systems that support them.
 
 [Portfolio](https://darshanscripts.github.io/darshan-shah-portfolio/) · [LinkedIn](https://www.linkedin.com/in/darshan-shah-tech/) · [Email](mailto:darshanshah4499@gmail.com) · [ORCID](https://orcid.org/0009-0006-5933-8155)
 
