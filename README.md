@@ -6,6 +6,12 @@ I'm a software developer working on voice interfaces, applied AI, and the backen
 
 ## Selected projects
 
+### Beyond Words
+
+A browser call prototype that turns German Sign Language into spoken German and shows replies as live captions. Aditya Ladawa and I built it in 24 hours and won first place at MagdeHack 2026.
+
+[Repository](https://github.com/DarshanScripts/magde-hack) · [Local setup](https://github.com/DarshanScripts/magde-hack#run-it)
+
 ### Relay
 
 A Windows voice workspace for municipal project handovers. Colleagues can ask about a project, open the cited passage in the original document, and interrupt desktop actions to take over. I worked on the Windows interface and avatar fallback.
