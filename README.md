@@ -18,7 +18,7 @@ A browser call prototype that turns German Sign Language into spoken German and 
 
 A Windows voice workspace for municipal project handovers. Colleagues can ask about a project, open the cited passage in the original document, and interrupt desktop actions to take over. I worked on the Windows interface and avatar fallback.
 
-[Repository](https://github.com/DarshanScripts/relay) · [Harbour demo and setup](https://github.com/DarshanScripts/relay/blob/main/docs/hildesheim-harbour-demo.md)
+[Repository](https://github.com/DarshanScripts/relay) · [Watch the demo](https://github.com/DarshanScripts/relay/releases/download/harbour-demo/demo_60fps.mp4) · [Harbour demo and setup](https://github.com/DarshanScripts/relay/blob/main/docs/hildesheim-harbour-demo.md)
 
 ### PeCal Pulse
 
@@ -42,10 +42,21 @@ A property management prototype that compiles emails, invoices, and other record
 
 A research project for running language models in an imperfect-information board game. I expanded match logging to capture more information about game outcomes. The runner can substitute moves, so results reflect the runner's policies as well as model choices.
 
-[Repository](https://github.com/DarshanScripts/stratego) · [Local setup](https://github.com/DarshanScripts/stratego#2-project-initialization-local-setup)
+[Repository](https://github.com/DarshanScripts/stratego) · [Watch a match](https://github.com/DarshanScripts/stratego/blob/main/semester_data/Stratego%20-%20Demo%20Video%20%28RP%203%29.mp4) · [Local setup](https://github.com/DarshanScripts/stratego#2-project-initialization-local-setup)
 
 ### CryoStudio
 
 A browser-based research prototype that measures distances in segmented abdominal CT data and visualizes gastric balloon cooling in a reference atlas. The cooling and pressure estimates are illustrative. I documented the two workflows with screenshots.
 
-[Repository](https://github.com/DarshanScripts/cryostudio) · [Run with the bundled case](https://github.com/DarshanScripts/cryostudio#run-locally)
+[Repository](https://github.com/DarshanScripts/cryostudio) · [Watch the demo](https://github.com/DarshanScripts/cryostudio/blob/main/presentation/cryostudio-demo.mp4) · [Run with the bundled case](https://github.com/DarshanScripts/cryostudio#run-locally)
+
+## Technical skills
+
+| Category | Technologies |
+| --- | --- |
+| Languages | Python, PHP, Java, JavaScript, SQL |
+| Backend | Flask, FastAPI, REST APIs |
+| Databases | PostgreSQL, MongoDB, MySQL, SQLite |
+| AI and ML | LLMs, agentic AI, Hugging Face, Ollama |
+| DevOps | Docker, Git, CI/CD |
+| Software engineering | UML, system design, testing |
