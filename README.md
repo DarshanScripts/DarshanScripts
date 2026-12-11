@@ -48,4 +48,4 @@ A research project for running language models in an imperfect-information board
 
 A browser-based research prototype that measures distances in segmented abdominal CT data and visualizes gastric balloon cooling in a reference atlas. The cooling and pressure estimates are illustrative. I documented the two workflows with screenshots.
 
-[Repository](https://github.com/DarshanScripts/anatomy-viewer) · [Run with the bundled case](https://github.com/DarshanScripts/anatomy-viewer#run-locally)
+[Repository](https://github.com/DarshanScripts/cryostudio) · [Run with the bundled case](https://github.com/DarshanScripts/cryostudio#run-locally)
