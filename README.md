@@ -12,7 +12,7 @@ Working on backend systems, data engineering and applied AI, with a particular i
 
 A browser call prototype that turns German Sign Language into spoken German and shows replies as live captions. Aditya Ladawa and I built it in 24 hours and won first place at MagdeHack 2026.
 
-[Repository](https://github.com/DarshanScripts/magde-hack) · [Local setup](https://github.com/DarshanScripts/magde-hack#run-it)
+[Repository](https://github.com/DarshanScripts/beyond-words) · [Local setup](https://github.com/DarshanScripts/beyond-words#run-it)
 
 ### Relay
 
