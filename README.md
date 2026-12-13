@@ -1,6 +1,6 @@
 # Darshan Shah
 
-Software Engineering @ enercity · MSc Digital Technologies (CS)
+Software Engineer at enercity · MSc Digital Technologies (CS)
 
 Working on backend systems, data engineering and applied AI, with a particular interest in LLMs, agentic systems and software automation.
 
